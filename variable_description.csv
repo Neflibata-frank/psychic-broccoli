@@ -1,0 +1,15 @@
+﻿variable,description,construction
+co2_total,城市碳排放总量（万吨）,CEADs 城市碳排放清单
+co2_pc,人均碳排放（吨/人）,co2_total × 1e6 / population
+co2_intensity,碳排放强度（万吨/亿元）,co2_total / GDP
+digital_index,数字化综合指数,电信业务总量/收入、宽带用户、移动电话用户、国际互联网用户、PKU-DFI 标准化后 PCA 第一主成分
+ln_gdp_pc,人均GDP对数,GDP×1e8 / population
+ln_population,人口对数,优先: 市区人口→城区人口→常住人口
+share_secondary,第二产业占比(%),第二产业占GDP的比重
+share_tertiary,第三产业占比(%),第三产业占GDP的比重
+ln_fixed_asset_investment,固定资产投资对数,固定资产投资(不含农户)
+ln_fdi,FDI对数,外商直接投资额×1e4
+fiscal_revenue,一般公共预算收入（亿元）,地方一般公共预算收入
+tertiary_share,产业结构（机制变量）,= share_tertiary
+ln_patent,发明专利授权量对数（机制变量）,发明专利授权量
+electricity_per_gdp,单位GDP用电量（机制变量）,全社会用电量 / GDP
